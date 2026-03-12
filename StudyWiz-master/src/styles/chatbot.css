@@ -1,0 +1,160 @@
+/* Winter button style for chat elements */
+.button {
+  cursor: pointer;
+  font-size: large;
+  font-family: inherit;
+  font-weight: bold;
+  color: #0011ff;
+  background-color: #f8f8fd;
+  padding: 0.8em 2.2em;
+  border-radius: 50em;
+  border: 6px solid #8b93f8;
+  box-shadow: 0px 8px #1f35ff;
+}
+
+.button:active {
+  position: relative;
+  top: 8px;
+  border: 6px solid #646fff;
+  box-shadow: 0px 0px;
+}
+
+/* Chat container styling */
+.chatbase-iframe {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+  z-index: 1000 !important;
+  background: white !important;
+}
+
+/* Hide default chat bubble */
+.chatbase-bubble-container {
+  display: none !important;
+}
+
+/* Target all possible message elements */
+iframe[src*="chatbase.co"] .message div,
+iframe[src*="chatbase.co"] .message span,
+iframe[src*="chatbase.co"] .message p,
+iframe[src*="chatbase.co"] .message-bubble,
+iframe[src*="chatbase.co"] .message-content,
+iframe[src*="chatbase.co"] .bot-message,
+iframe[src*="chatbase.co"] .user-message {
+  all: initial !important;
+  cursor: pointer !important;
+  font-size: large !important;
+  font-family: inherit !important;
+  font-weight: bold !important;
+  color: #0011ff !important;
+  background-color: #f8f8fd !important;
+  padding: 0.8em 2.2em !important;
+  border-radius: 50em !important;
+  border: 6px solid #8b93f8 !important;
+  box-shadow: 0px 8px #1f35ff !important;
+  display: inline-block !important;
+  text-align: left !important;
+  max-width: 80% !important;
+  margin: 10px 20px !important;
+  position: relative !important;
+  transition: none !important;
+  white-space: pre-wrap !important;
+  word-wrap: break-word !important;
+}
+
+/* Active state for all message elements */
+iframe[src*="chatbase.co"] .message div:active,
+iframe[src*="chatbase.co"] .message span:active,
+iframe[src*="chatbase.co"] .message p:active,
+iframe[src*="chatbase.co"] .message-bubble:active,
+iframe[src*="chatbase.co"] .message-content:active,
+iframe[src*="chatbase.co"] .bot-message:active,
+iframe[src*="chatbase.co"] .user-message:active {
+  position: relative !important;
+  top: 8px !important;
+  border: 6px solid #646fff !important;
+  box-shadow: 0px 0px !important;
+}
+
+/* Message alignment */
+iframe[src*="chatbase.co"] .message.incoming div,
+iframe[src*="chatbase.co"] .message.bot div,
+iframe[src*="chatbase.co"] .bot-message {
+  float: left !important;
+  clear: both !important;
+}
+
+iframe[src*="chatbase.co"] .message.outgoing div,
+iframe[src*="chatbase.co"] .message.user div,
+iframe[src*="chatbase.co"] .user-message {
+  float: right !important;
+  clear: both !important;
+}
+
+/* Input box styling */
+iframe[src*="chatbase.co"] .chat-input-container input,
+iframe[src*="chatbase.co"] .chat-input,
+iframe[src*="chatbase.co"] textarea {
+  all: initial !important;
+  cursor: pointer !important;
+  font-size: large !important;
+  font-family: inherit !important;
+  font-weight: bold !important;
+  color: #0011ff !important;
+  background-color: #f8f8fd !important;
+  padding: 0.8em 2.2em !important;
+  border-radius: 50em !important;
+  border: 6px solid #8b93f8 !important;
+  box-shadow: 0px 8px #1f35ff !important;
+  width: calc(100% - 120px) !important;
+  margin: 10px !important;
+  display: inline-block !important;
+}
+
+/* Send button styling */
+iframe[src*="chatbase.co"] .send-button,
+iframe[src*="chatbase.co"] button[type="submit"] {
+  all: initial !important;
+  cursor: pointer !important;
+  font-size: large !important;
+  font-family: inherit !important;
+  font-weight: bold !important;
+  color: #0011ff !important;
+  background-color: #f8f8fd !important;
+  padding: 0.8em 2.2em !important;
+  border-radius: 50em !important;
+  border: 6px solid #8b93f8 !important;
+  box-shadow: 0px 8px #1f35ff !important;
+  position: relative !important;
+  margin: 10px !important;
+  display: inline-block !important;
+}
+
+/* Send button active state */
+iframe[src*="chatbase.co"] .send-button:active,
+iframe[src*="chatbase.co"] button[type="submit"]:active {
+  position: relative !important;
+  top: 8px !important;
+  border: 6px solid #646fff !important;
+  box-shadow: 0px 0px !important;
+}
+
+/* Clean container styles */
+iframe[src*="chatbase.co"] .message-container,
+iframe[src*="chatbase.co"] .chat-container {
+  background: transparent !important;
+  border: none !important;
+  padding: 20px !important;
+  height: 100% !important;
+  overflow-y: auto !important;
+}
+
+/* Reset any unwanted styles */
+iframe[src*="chatbase.co"] * {
+  font-family: inherit !important;
+  transition: none !important;
+  transform: none !important;
+  animation: none !important;
+} 
